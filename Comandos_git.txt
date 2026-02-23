@@ -1,0 +1,14 @@
+Comandos básicos
+git init
+git config --global user.name "apinedar322-cpu"
+git config --global user.email apinedar322@inemkennedy.edu.co
+git config user.name
+git config user.email 
+clear
+git status 
+git add .
+git commit -m "listo para subir"
+git commit -m "segundo commit"
+git remote add origin https://github.com/apinedar322-cpu/primer_repositorio.git
+
+ 
